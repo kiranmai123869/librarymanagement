@@ -1,0 +1,46 @@
+.admin-dashboard {
+  display: flex;
+  height: 100vh;
+}
+
+.admin-menubar {
+  width: 220px;
+  background-color: #2c3e50;
+  color: white;
+  padding: 20px;
+}
+
+.admin-logo {
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.admin-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.admin-menu li {
+  margin: 10px 0;
+}
+
+.admin-menu button {
+  width: 100%;
+  padding: 10px;
+  background: #34495e;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.admin-menu button:hover {
+  background: #1abc9c;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 30px;
+  background: #f8f9fa;
+  overflow-y: auto;
+}

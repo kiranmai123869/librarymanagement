@@ -1,0 +1,5 @@
+package dev.repository;
+
+public class UsersRepository {
+
+}

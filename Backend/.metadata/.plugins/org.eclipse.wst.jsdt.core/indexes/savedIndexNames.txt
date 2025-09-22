@@ -1,0 +1,7 @@
+INDEX VERSION 1.4+C:\DEVOPS FULL STACK\FullStackWeb\Backend\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+2275088208.index
+2731772885.index
+253460990.index
+409230306.index
+1967427930.index
+4009402400.index

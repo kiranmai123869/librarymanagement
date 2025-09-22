@@ -1,0 +1,66 @@
+.manage-books {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.book-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.book-form input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.book-form button {
+  padding: 8px 15px;
+  background: #1abc9c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.book-form button:hover {
+  background: #16a085;
+}
+
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.book-table th,
+.book-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.book-table th {
+  background: #3498db;
+  color: white;
+}
+
+.book-table td button {
+  margin-right: 6px;
+  padding: 5px 10px;
+  background: #f39c12;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.book-table td button:last-child {
+  background: #e74c3c;
+}
+
+.book-table td button:hover {
+  opacity: 0.9;
+}
